@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "title": "BiznesAI — G‘oyangizdan muvaffaqiyatli biznes sari",
+    "description": "BiznesAI yordamida biznes-reja yarating, moliyaviy hisob-kitoblarni amalga oshiring, strategiyangizni ishlab chiqing va investorlar uchun professional taqdimot tayyorlang."
+  },
+  "nav": {
+    "features": "Imkoniyatlar",
+    "templates": "Shablonlar",
+    "pricing": "Tariflar",
+    "help": "Yordam",
+    "openApp": "Ilovani ochish"
+  },
+  "theme": {
+    "label": "Mavzu",
+    "light": "Yorug‘",
+    "dark": "Tungi",
+    "system": "Tizim"
+  },
+  "landing": {
+    "badge": "Intellektual biznes-rejalashtirish muhiti",
+    "headline": "Biznes g‘oyangizni professional rejaga aylantiring.",
+    "description": "BiznesAI yordamida biznes-reja yarating, moliyaviy hisob-kitoblarni amalga oshiring, strategiyangizni ishlab chiqing va investorlar uchun professional taqdimot tayyorlang.",
+    "ctaPrimary": "Biznes-reja yaratish",
+    "ctaSecondary": "Demo ko‘rish",
+    "disclaimer": "BiznesAI rejalashtirish vositalarini taqdim etadi. Moliyaviy prognozlar sizning taxminlaringizga asoslangan hisob-kitoblar bo‘lib, biznes natijasiga kafolat bermaydi."
+  }
+}

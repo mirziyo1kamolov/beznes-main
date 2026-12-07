@@ -1,0 +1,27 @@
+{
+  "meta": {
+    "title": "BiznesAI — From your idea to a successful business",
+    "description": "Create business plans, run financial models, develop strategy, and prepare investor pitch decks with BiznesAI."
+  },
+  "nav": {
+    "features": "Features",
+    "templates": "Templates",
+    "pricing": "Pricing",
+    "help": "Help",
+    "openApp": "Open app"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "landing": {
+    "badge": "Intelligent business planning workspace",
+    "headline": "Turn your business idea into a professional plan.",
+    "description": "Create a business plan, run financial models, build your strategy, and prepare a professional investor pitch deck with BiznesAI.",
+    "ctaPrimary": "Create a business plan",
+    "ctaSecondary": "Open demo",
+    "disclaimer": "BiznesAI provides planning tools. Financial projections are estimates based on your assumptions, not guarantees of business results."
+  }
+}
